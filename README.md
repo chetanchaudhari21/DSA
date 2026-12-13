@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/chetanchaudhari21/DSA/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/chetanchaudhari21/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/chetanchaudhari21/DSA/tree/master/0202-happy-number) |
+| [0258-add-digits](https://github.com/chetanchaudhari21/DSA/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/chetanchaudhari21/DSA/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/chetanchaudhari21/DSA/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/chetanchaudhari21/DSA/tree/master/0509-fibonacci-number) |
@@ -352,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/chetanchaudhari21/DSA/tree/master/0258-add-digits) |
 | [0495-teemo-attacking](https://github.com/chetanchaudhari21/DSA/tree/master/0495-teemo-attacking) |
 | [0682-baseball-game](https://github.com/chetanchaudhari21/DSA/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/chetanchaudhari21/DSA/tree/master/0844-backspace-string-compare) |
@@ -557,4 +559,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/chetanchaudhari21/DSA/tree/master/0509-fibonacci-number) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/chetanchaudhari21/DSA/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
